@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "titre": "Atomic Habits",
+        "auteur": "James Clear",
+        "categorie": "Développement personnel",
+        "annee": 2018,
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "titre": "Sapiens",
+        "auteur": "Yuval Noah Harari",
+        "categorie": "Histoire",
+        "annee": 2015,
+        "disponible": false
+    },
+    {
+        "id": 3,
+        "titre": "Le Monde sans fin",
+        "auteur": "Christophe Blain",
+        "categorie": "Bande dessinée",
+        "annee": 2022,
+        "disponible": true
+    },
+    {
+        "id": 4,
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exupéry",
+        "categorie": "Littérature",
+        "annee": 1943,
+        "disponible": true
+    },
+    {
+        "id": 5,
+        "titre": "1984",
+        "auteur": "George Orwell",
+        "categorie": "Science-fiction",
+        "annee": 1949,
+        "disponible": false
+    }
+]

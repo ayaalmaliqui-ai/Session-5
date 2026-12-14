@@ -1,34 +1,71 @@
 <?php
+function getBooks() {
+    $fichier = __DIR__ . "/data/livres.json";
 
-// Récupérer les articles depuis le fichier JSON
-function get_derniers_articles() {
-
-    $fichier = __DIR__ . '/data/articles.json';
-
-    if (!file_exists($fichier)) {
+    if(!file_exists($fichier)) {
         return [];
     }
 
-    $contenu_json = file_get_contents($fichier);
+    $contenu = file_get_contents($fichier);
 
-    $articles = json_decode($contenu_json, true);
+    $books = json_decode($contenu, true);
 
-    return is_array($articles) ? $articles : [];
+    return is_array($books) ? $books : [];
+}
+
+function countBooks() {
+    return count(getBooks()) ;
 }
 
 
-// Récupérer les catégories depuis le fichier JSON
-function get_categories() {
+function availableBooks() {
+    $books = getBooks();
+    $disponible = [];
+    foreach ($books as $book) {
+        if($book["disponible"]===true) {
+            $disponible[] = $book;
+        }
+    }
+    return $disponible;
+}
 
-    $fichier = __DIR__ . '/data/categories.json';
+function booksWithDateFilter($annee) {
+    $books = getBooks();
+    $more = [];
+    foreach ($books as $book) {
+        if ($book["annee"]> $annee) {
+            $more[] = $book;
+        }
+    }
+    return $more;
+}
 
-    if (!file_exists($fichier)) {
-        return [];
+function booksWithCategoryFilter($categorie){
+    $books = getBooks();
+    $cat = 0;
+    foreach ($books as $book) {
+        if($book["categorie"] === $categorie){
+            $cat = $cat +1;
+        }
+    }
+    return $cat;
+}
+
+
+
+function countAvailableBooks() {
+    return count(availableBooks());
+}
+
+function getCategories() {
+    $books = getBooks();
+    $categories = [];
+
+    foreach ($books as $book) {
+        if (!empty($book["categorie"])) {
+            $categories[] = $book["categorie"];
+        }
     }
 
-    $contenu_json = file_get_contents($fichier);
-
-    $categories = json_decode($contenu_json, true);
-
-    return is_array($categories) ? $categories : [];
+    return array_values(array_unique($categories));
 }
