@@ -1,0 +1,110 @@
+[
+    {
+        "id": 1,
+        "title": "Portefeuille marron",
+        "description": "Un portefeuille en cuir marron perdu près de la cafétéria.",
+        "image": "images/wallet.png",
+        "status": "lost",
+        "status_label": "Objet perdu",
+        "location": "Cafétéria"
+    },
+    {
+        "id": 2,
+        "title": "Casque audio noir",
+        "description": "Un casque audio noir retrouvé dans une salle de classe.",
+        "image": "images/headphones.png",
+        "status": "found",
+        "status_label": "Objet trouvé",
+        "location": "Salle de classe"
+    },
+    {
+        "id": 3,
+        "title": "Lunettes de vue",
+        "description": "Une paire de lunettes retrouvée près de la bibliothèque.",
+        "image": "images/glasses.png",
+        "status": "found",
+        "status_label": "Objet trouvé",
+        "location": "Bibliothèque"
+    },
+    {
+        "id": 4,
+        "title": "Bouteille d'eau bleue",
+        "description": "Une bouteille d'eau bleue perdue pendant la pause.",
+        "image": "images/water-bottle.png",
+        "status": "lost",
+        "status_label": "Objet perdu",
+        "location": "Cour du campus"
+    },
+    {
+        "id": 5,
+        "title": "Parapluie rose",
+        "description": "Un parapluie rose retrouvé à l'entrée principale.",
+        "image": "images/umbrella.png",
+        "status": "found",
+        "status_label": "Objet trouvé",
+        "location": "Entrée principale"
+    },
+    {
+        "id": 6,
+        "title": "Montre argentée",
+        "description": "Une montre argentée perdue près de la salle informatique.",
+        "image": "images/watch.png",
+        "status": "lost",
+        "status_label": "Objet perdu",
+        "location": "Salle informatique"
+    },
+    {
+        "id": 7,
+        "title": "Cahier bleu",
+        "description": "Un cahier bleu retrouvé sur une table de travail.",
+        "image": "images/notebook.png",
+        "status": "found",
+        "status_label": "Objet trouvé",
+        "location": "Espace de travail"
+    },
+    {
+        "id": 8,
+        "title": "Veste beige",
+        "description": "Une veste beige perdue après les cours.",
+        "image": "images/jacket.png",
+        "status": "lost",
+        "status_label": "Objet perdu",
+        "location": "Couloir principal"
+    },
+    {
+        "id": 9,
+        "title": "Collier argenté",
+        "description": "Un collier argenté retrouvé près du jardin.",
+        "image": "images/necklace.png",
+        "status": "found",
+        "status_label": "Objet trouvé",
+        "location": "Jardin du campus"
+    },
+    {
+        "id": 10,
+        "title": "Souris informatique",
+        "description": "Une souris informatique blanche perdue dans une salle.",
+        "image": "images/mouse.png",
+        "status": "lost",
+        "status_label": "Objet perdu",
+        "location": "Salle de formation"
+    },
+    {
+        "id": 11,
+        "title": "Sac à dos noir",
+        "description": "Un sac à dos noir perdu près de la bibliothèque.",
+        "image": "images/backpack.png",
+        "status": "lost",
+        "status_label": "Objet perdu",
+        "location": "Bibliothèque"
+    },
+    {
+        "id": 12,
+        "title": "Clés avec porte-clés",
+        "description": "Un trousseau de clés retrouvé dans la salle de formation.",
+        "image": "images/keys.png",
+        "status": "found",
+        "status_label": "Objet trouvé",
+        "location": "Salle de formation"
+    }
+]
